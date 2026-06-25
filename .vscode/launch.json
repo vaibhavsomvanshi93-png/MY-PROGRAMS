@@ -8,8 +8,8 @@
       "args": [],
       "stopAtEntry": false,
       "externalConsole": true,
-      "cwd": "c:/Users/DELL/Desktop/MY codes",
-      "program": "c:/Users/DELL/Desktop/MY codes/build/Debug/outDebug",
+      "cwd": "c:/Users/DELL/Desktop/My _codes",
+      "program": "c:/Users/DELL/Desktop/My _codes/build/Debug/outDebug",
       "MIMode": "gdb",
       "miDebuggerPath": "gdb",
       "setupCommands": [
